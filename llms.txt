@@ -1,0 +1,14 @@
+# json-mend
+
+> Zero-dependency Python library & CLI that repairs broken LLM JSON against a JSON Schema and emits minimal 1-line retry feedback when repair fails.
+
+## Core Documentation
+
+- [README](README.md): Python API, CLI pipe usage, comparison with json-repair and Instructor.
+- [Repair Engine](src/json_mend/repair.py): Handles markdown fences, comments, single quotes, Python literals, trailing commas, and truncated brackets.
+- [Schema Coercion](src/json_mend/schema_coerce.py): Lightweight zero-dep JSON Schema type coercion and validation.
+
+## Optional
+
+- [Tests](tests/test_json_mend.py): Unit test suite covering broken local LLM outputs and CLI piping.
+- [License](LICENSE): MIT license.
